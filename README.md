@@ -1,4 +1,4 @@
-# teachconf
+# GiDe
 
 Contributors:
 
